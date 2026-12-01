@@ -5,7 +5,8 @@ import streamlit as st
 
 from utils.groq_llm import GroqChatLLM
 
-
+GROQ_API_KEY = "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"
+GROQ_MODEL = "openai/gpt-oss-120b"
 # --------------------------------------------------
 # PAGE CONFIGURATION
 # --------------------------------------------------
